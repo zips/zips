@@ -1,3 +1,5 @@
+[![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
+
 I build tools for AI agents and for the people who run websites. Small, tested, and honest about what they don't do.
 
 <!-- stats:start -->
@@ -26,14 +28,14 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 **Latest releases**
 
 <!-- releases:start -->
-- [promptcheck 0.1.0](https://github.com/zips/promptcheck/releases/tag/v0.1.0) - 2026-12-16
-- [llmjson 0.1.0](https://github.com/zips/llmjson/releases/tag/v0.1.0) - 2026-12-16
-- [llmstxt 0.1.0](https://github.com/zips/llmstxt/releases/tag/v0.1.0) - 2026-12-16
-- [seo-mcp 0.1.0](https://github.com/zips/seo-mcp/releases/tag/v0.1.0) - 2026-12-16
-- [mdchunk 0.1.0](https://github.com/zips/mdchunk/releases/tag/v0.1.0) - 2026-12-16
-- [robotscheck 0.1.0](https://github.com/zips/robotscheck/releases/tag/v0.1.0) - 2026-12-16
-- [envcheck 0.1.0](https://github.com/zips/envcheck/releases/tag/v0.1.0) - 2026-12-16
-- [redirtrace 0.1.0](https://github.com/zips/redirtrace/releases/tag/v0.1.0) - 2026-12-16
+- [promptcheck 0.1.0](https://github.com/zips/promptcheck/releases/tag/v0.1.0)
+- [llmjson 0.1.0](https://github.com/zips/llmjson/releases/tag/v0.1.0)
+- [llmstxt 0.1.0](https://github.com/zips/llmstxt/releases/tag/v0.1.0)
+- [seo-mcp 0.1.0](https://github.com/zips/seo-mcp/releases/tag/v0.1.0)
+- [mdchunk 0.1.0](https://github.com/zips/mdchunk/releases/tag/v0.1.0)
+- [robotscheck 0.1.0](https://github.com/zips/robotscheck/releases/tag/v0.1.0)
+- [envcheck 0.1.0](https://github.com/zips/envcheck/releases/tag/v0.1.0)
+- [redirtrace 0.1.0](https://github.com/zips/redirtrace/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
@@ -46,6 +48,9 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 | [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
 | [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
 | [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
+| [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
+| [llmredact](https://github.com/zips/llmredact) | Swaps emails, phones and card numbers for placeholders before text reaches an LLM, then restores them | Python |
+| [ragmetrics](https://github.com/zips/ragmetrics) | Scores a RAG retriever: recall, precision, MRR and nDCG | Python |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
 **SEO and marketing**
@@ -68,5 +73,3 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 | [invoicekit](https://github.com/zips/invoicekit) | Turns a JSON file into a PDF invoice | Python |
 
 Every project has tests that run on each push, a release and an MIT licence.
-
-[![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
