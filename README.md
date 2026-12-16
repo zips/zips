@@ -1,4 +1,4 @@
-Small tools. Zero runtime dependencies. Tests or it didn't happen.
+Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
 
 **Built with**
 
@@ -10,9 +10,11 @@ Small tools. Zero runtime dependencies. Tests or it didn't happen.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-servers-6E56CF)
 
 **Projects**
 
+[![seo-mcp tests](https://img.shields.io/github/actions/workflow/status/zips/seo-mcp/ci.yml?branch=main&label=seo-mcp%20tests)](https://github.com/zips/seo-mcp)
 [![inboxtriage tests](https://img.shields.io/github/actions/workflow/status/zips/inboxtriage/ci.yml?branch=main&label=inboxtriage%20tests)](https://github.com/zips/inboxtriage)
 [![mdchunk tests](https://img.shields.io/github/actions/workflow/status/zips/mdchunk/ci.yml?branch=main&label=mdchunk%20tests)](https://github.com/zips/mdchunk)
 [![sitecheck tests](https://img.shields.io/github/actions/workflow/status/zips/sitecheck/ci.yml?branch=main&label=sitecheck%20tests)](https://github.com/zips/sitecheck)
