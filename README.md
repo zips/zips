@@ -22,5 +22,8 @@ Small tools. Zero runtime dependencies. Tests or it didn't happen.
 [![cronplain tests](https://img.shields.io/github/actions/workflow/status/zips/cronplain/ci.yml?branch=main&label=cronplain%20tests)](https://github.com/zips/cronplain)
 [![redirtrace tests](https://img.shields.io/github/actions/workflow/status/zips/redirtrace/ci.yml?branch=main&label=redirtrace%20tests)](https://github.com/zips/redirtrace)
 [![envcheck tests](https://img.shields.io/github/actions/workflow/status/zips/envcheck/ci.yml?branch=main&label=envcheck%20tests)](https://github.com/zips/envcheck)
+[![robotscheck tests](https://img.shields.io/github/actions/workflow/status/zips/robotscheck/ci.yml?branch=main&label=robotscheck%20tests)](https://github.com/zips/robotscheck)
+
+**Try in your browser:** [UTM link builder](https://zips.github.io/utmkit/) · [cron expression explainer](https://zips.github.io/cronplain/)
 
 [![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
