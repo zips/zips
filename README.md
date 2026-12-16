@@ -19,6 +19,7 @@ Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
 | [seo-mcp](https://github.com/zips/seo-mcp) | MCP server that lets AI agents inspect a page, trace redirects and check robots.txt | TypeScript |
 | [inboxtriage](https://github.com/zips/inboxtriage) | Sorts a support inbox with an LLM: category, priority, summary and draft reply, with a fallback when the model fails | Python |
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
+| [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
 **SEO and marketing**
