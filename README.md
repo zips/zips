@@ -14,6 +14,7 @@ Small tools. Zero runtime dependencies. Tests or it didn't happen.
 **Projects**
 
 [![inboxtriage tests](https://img.shields.io/github/actions/workflow/status/zips/inboxtriage/ci.yml?branch=main&label=inboxtriage%20tests)](https://github.com/zips/inboxtriage)
+[![mdchunk tests](https://img.shields.io/github/actions/workflow/status/zips/mdchunk/ci.yml?branch=main&label=mdchunk%20tests)](https://github.com/zips/mdchunk)
 [![sitecheck tests](https://img.shields.io/github/actions/workflow/status/zips/sitecheck/ci.yml?branch=main&label=sitecheck%20tests)](https://github.com/zips/sitecheck)
 [![invoicekit tests](https://img.shields.io/github/actions/workflow/status/zips/invoicekit/ci.yml?branch=main&label=invoicekit%20tests)](https://github.com/zips/invoicekit)
 [![pulsewatch tests](https://img.shields.io/github/actions/workflow/status/zips/pulsewatch/ci.yml?branch=main&label=pulsewatch%20tests)](https://github.com/zips/pulsewatch)
