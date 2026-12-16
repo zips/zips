@@ -45,6 +45,7 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
 | [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
 | [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
+| [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
 **SEO and marketing**
