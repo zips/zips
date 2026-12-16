@@ -1,6 +1,6 @@
-"""Keep two parts of README.md current: the activity line and the "Latest releases" list.
+"""Keep three parts of README.md current: the activity line, the language badges and the "Latest releases" list.
 
-Both are built from the account's public repositories. Run by
+All three are built from the account's public repositories. Run by
 .github/workflows/releases.yml. Standard library only.
 """
 
@@ -11,6 +11,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter
 
@@ -54,6 +55,43 @@ def gather(fetch=request) -> tuple[list[dict], dict]:
     return releases[:SHOWN], stats
 
 
+# Badge colour and Simple Icons logo for each language GitHub reports. Unknown languages get a plain badge.
+BADGES = {
+    "Python": ("3776AB", "python"),
+    "TypeScript": ("3178C6", "typescript"),
+    "JavaScript": ("F7DF1E", "javascript"),
+    "Go": ("00ADD8", "go"),
+    "Rust": ("000000", "rust"),
+    "C": ("A8B9CC", "c"),
+    "C++": ("00599C", "cplusplus"),
+    "C#": ("512BD4", "dotnet"),
+    "Kotlin": ("7F52FF", "kotlin"),
+    "Java": ("ED8B00", "openjdk"),
+    "Swift": ("F05138", "swift"),
+    "Ruby": ("CC342D", "ruby"),
+    "PHP": ("777BB4", "php"),
+    "Dart": ("0175C2", "dart"),
+    "Elixir": ("4B275F", "elixir"),
+    "Zig": ("F7A41D", "zig"),
+    "Lua": ("2C2D72", "lua"),
+    "Haskell": ("5D4F85", "haskell"),
+    "Scala": ("DC322F", "scala"),
+    "Shell": ("4EAA25", "gnubash"),
+    "HTML": ("E34F26", "html5"),
+    "CSS": ("1572B6", "css"),
+}
+
+
+def render_badges(languages: list[str]) -> str:
+    lines = []
+    for name in languages:
+        color, logo = BADGES.get(name, ("555555", ""))
+        label = urllib.parse.quote(name.replace("-", "--").replace("_", "__"), safe="")
+        icon = f"?logo={logo}&logoColor=white" if logo else ""
+        lines.append(f"![{name}](https://img.shields.io/badge/{label}-{color}{icon})")
+    return "\n".join(lines)
+
+
 def render_releases(releases: list[dict]) -> str:
     return "\n".join(f"- [{r['repo']} {r['tag'].lstrip('v')}]({r['url']})" for r in releases)
 
@@ -81,6 +119,8 @@ def main() -> int:
     with open("README.md", encoding="utf-8") as handle:
         before = handle.read()
     after = replace(before, "stats", render_stats(stats))
+    if "<!-- languages:start -->" in after:
+        after = replace(after, "languages", render_badges(stats["languages"]))
     if releases:
         after = replace(after, "releases", render_releases(releases))
     if after != before:
