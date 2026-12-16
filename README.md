@@ -1,6 +1,7 @@
 I build tools for AI agents and for the people who run websites. Small, tested, and honest about what they don't do.
 
 <!-- stats:start -->
+**180 commits** across **15 public projects**, written in Python, TypeScript, Go and Rust.
 <!-- stats:end -->
 
 **Start here**
@@ -25,9 +26,14 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 **Latest releases**
 
 <!-- releases:start -->
+- [utmkit 0.1.0](https://github.com/zips/utmkit/releases/tag/v0.1.0) - 2026-12-16
+- [sitecheck 0.1.0](https://github.com/zips/sitecheck/releases/tag/v0.1.0) - 2026-12-16
+- [seo-mcp 0.1.0](https://github.com/zips/seo-mcp/releases/tag/v0.1.0) - 2026-12-16
+- [robotscheck 0.1.0](https://github.com/zips/robotscheck/releases/tag/v0.1.0) - 2026-12-16
+- [redirtrace 0.1.0](https://github.com/zips/redirtrace/releases/tag/v0.1.0) - 2026-12-16
+- [pulsewatch 0.1.0](https://github.com/zips/pulsewatch/releases/tag/v0.1.0) - 2026-12-16
 - [promptcheck 0.1.0](https://github.com/zips/promptcheck/releases/tag/v0.1.0) - 2026-12-16
-- [llmjson 0.1.0](https://github.com/zips/llmjson/releases/tag/v0.1.0) - 2026-12-16
-- [llmstxt 0.1.0](https://github.com/zips/llmstxt/releases/tag/v0.1.0) - 2026-12-16
+- [mdchunk 0.1.0](https://github.com/zips/mdchunk/releases/tag/v0.1.0) - 2026-12-16
 <!-- releases:end -->
 
 **AI and agents**
