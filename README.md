@@ -3,7 +3,7 @@
 I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
-**180 commits** across **15 public projects**, written in Python, TypeScript, Go and Rust.
+**269 commits** across **27 public projects**, written in Python, TypeScript, Go, Rust and C.
 <!-- stats:end -->
 
 **Start here**
@@ -32,14 +32,14 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
-- [promptcheck 0.1.0](https://github.com/zips/promptcheck/releases/tag/v0.1.0)
-- [llmjson 0.1.0](https://github.com/zips/llmjson/releases/tag/v0.1.0)
-- [llmstxt 0.1.0](https://github.com/zips/llmstxt/releases/tag/v0.1.0)
-- [seo-mcp 0.1.0](https://github.com/zips/seo-mcp/releases/tag/v0.1.0)
-- [mdchunk 0.1.0](https://github.com/zips/mdchunk/releases/tag/v0.1.0)
-- [robotscheck 0.1.0](https://github.com/zips/robotscheck/releases/tag/v0.1.0)
-- [envcheck 0.1.0](https://github.com/zips/envcheck/releases/tag/v0.1.0)
-- [redirtrace 0.1.0](https://github.com/zips/redirtrace/releases/tag/v0.1.0)
+- [vecsearch 0.1.0](https://github.com/zips/vecsearch/releases/tag/v0.1.0)
+- [mcpcheck 0.1.0](https://github.com/zips/mcpcheck/releases/tag/v0.1.0)
+- [llmstream 0.1.0](https://github.com/zips/llmstream/releases/tag/v0.1.0)
+- [llmcache 0.1.0](https://github.com/zips/llmcache/releases/tag/v0.1.0)
+- [llmretry 0.1.0](https://github.com/zips/llmretry/releases/tag/v0.1.0)
+- [toolspec 0.1.0](https://github.com/zips/toolspec/releases/tag/v0.1.0)
+- [hiddentext 0.1.0](https://github.com/zips/hiddentext/releases/tag/v0.1.0)
+- [ctxtrim 0.1.0](https://github.com/zips/ctxtrim/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
