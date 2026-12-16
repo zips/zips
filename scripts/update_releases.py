@@ -47,8 +47,8 @@ def gather(fetch=request) -> tuple[list[dict], dict]:
     for repo in repos:
         release, _ = fetch(f"/repos/{USER}/{repo['name']}/releases/latest")
         if release and not release.get("draft"):
-            releases.append({"repo": repo["name"], "tag": release["tag_name"], "url": release["html_url"], "date": release["published_at"][:10]})
-    releases.sort(key=lambda r: (r["date"], r["repo"]), reverse=True)
+            releases.append({"repo": repo["name"], "tag": release["tag_name"], "url": release["html_url"], "date": release["published_at"][:10], "when": release["published_at"]})
+    releases.sort(key=lambda r: r["when"], reverse=True)
     languages = [name for name, _ in Counter(r["language"] for r in repos if r.get("language")).most_common()]
     stats = {"repos": len(repos), "commits": sum(commit_count(r["name"], fetch) for r in repos), "languages": languages}
     return releases[:SHOWN], stats
