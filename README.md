@@ -1,4 +1,11 @@
-Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
+I build tools for AI agents and for the people who run websites. Small, tested, and honest about what they don't do.
+
+**Start here**
+
+- [seo-mcp](https://github.com/zips/seo-mcp): gives Claude Code, Cursor and other agents real SEO checks through MCP
+- [llmjson](https://github.com/zips/llmjson): gets valid JSON out of any LLM reply, including ones cut off mid-answer
+- [promptcheck](https://github.com/zips/promptcheck): regression tests for prompts, for any model or provider
+- In your browser, nothing to install: [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
 
 **Built with**
 
@@ -12,6 +19,14 @@ Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-servers-6E56CF)
 
+**Latest releases**
+
+<!-- releases:start -->
+- [promptcheck 0.1.0](https://github.com/zips/promptcheck/releases/tag/v0.1.0) - 2026-12-16
+- [llmjson 0.1.0](https://github.com/zips/llmjson/releases/tag/v0.1.0) - 2026-12-16
+- [llmstxt 0.1.0](https://github.com/zips/llmstxt/releases/tag/v0.1.0) - 2026-12-16
+<!-- releases:end -->
+
 **AI and agents**
 
 | Project | What it does | Language |
@@ -20,6 +35,7 @@ Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
 | [inboxtriage](https://github.com/zips/inboxtriage) | Sorts a support inbox with an LLM: category, priority, summary and draft reply, with a fallback when the model fails | Python |
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
 | [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
+| [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
 **SEO and marketing**
@@ -42,7 +58,5 @@ Small tools that do one job. Few or no dependencies. Tests or it didn't happen.
 | [invoicekit](https://github.com/zips/invoicekit) | Turns a JSON file into a PDF invoice | Python |
 
 Every project has tests that run on each push, a release and an MIT licence.
-
-**Try in your browser:** [UTM link builder](https://zips.github.io/utmkit/) · [cron expression explainer](https://zips.github.io/cronplain/)
 
 [![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
