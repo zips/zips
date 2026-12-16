@@ -1,6 +1,6 @@
 [![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
 
-I build tools for AI agents and for the people who run websites. Small, tested and ready to use.
+I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
 **180 commits** across **15 public projects**, written in Python, TypeScript, Go and Rust.
@@ -9,6 +9,7 @@ I build tools for AI agents and for the people who run websites. Small, tested a
 **Start here**
 
 - [seo-mcp](https://github.com/zips/seo-mcp): gives Claude Code, Cursor and other agents real SEO checks through MCP
+- [mcpcheck](https://github.com/zips/mcpcheck): tests any MCP server from the command line and shows what a model will see
 - [llmjson](https://github.com/zips/llmjson): gets valid JSON out of any LLM reply, including ones cut off mid-answer
 - [promptcheck](https://github.com/zips/promptcheck): regression tests for prompts, for any model or provider
 - In your browser, nothing to install: [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
@@ -43,15 +44,20 @@ I build tools for AI agents and for the people who run websites. Small, tested a
 | Project | What it does | Language |
 | --- | --- | --- |
 | [seo-mcp](https://github.com/zips/seo-mcp) | MCP server that lets AI agents inspect a page, trace redirects and check robots.txt | TypeScript |
+| [mcpcheck](https://github.com/zips/mcpcheck) | Tests an MCP server from the command line: lists its tools, catches broken definitions and shows their context cost | Go |
+| [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
+| [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
+| [llmstream](https://github.com/zips/llmstream) | Reads streaming LLM responses without an SDK: events, text and tool calls put back together | Python |
+| [llmretry](https://github.com/zips/llmretry) | Retries LLM API calls only when it helps: rate limits and server errors, with backoff and Retry-After | Python |
+| [llmcache](https://github.com/zips/llmcache) | Caches LLM calls on disk so the same prompt is never paid for twice | Python |
+| [toolspec](https://github.com/zips/toolspec) | Turns a Python function into a tool definition for OpenAI-style and Anthropic-style APIs, and runs the call | Python |
+| [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
 | [inboxtriage](https://github.com/zips/inboxtriage) | Sorts a support inbox with an LLM: category, priority, summary and draft reply, with a fallback when the model fails | Python |
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
-| [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
-| [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
-| [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
-| [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
-| [llmredact](https://github.com/zips/llmredact) | Swaps emails, phones and card numbers for placeholders before text reaches an LLM, then restores them | Python |
 | [ragmetrics](https://github.com/zips/ragmetrics) | Scores a RAG retriever: recall, precision, MRR and nDCG | Python |
+| [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
 | [ctxtrim](https://github.com/zips/ctxtrim) | Fits a chat history into a token budget without splitting tool calls from their results | Python |
+| [llmredact](https://github.com/zips/llmredact) | Swaps emails, phones and card numbers for placeholders before text reaches an LLM, then restores them | Python |
 | [hiddentext](https://github.com/zips/hiddentext) | Finds and removes invisible characters used to smuggle instructions into prompts | Python |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
