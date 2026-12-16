@@ -1,6 +1,6 @@
 [![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
 
-I build tools for AI agents and for the people who run websites. Small, tested, and honest about what they don't do.
+I build tools for AI agents and for the people who run websites. Small, tested and ready to use.
 
 <!-- stats:start -->
 **180 commits** across **15 public projects**, written in Python, TypeScript, Go and Rust.
@@ -51,6 +51,8 @@ I build tools for AI agents and for the people who run websites. Small, tested, 
 | [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
 | [llmredact](https://github.com/zips/llmredact) | Swaps emails, phones and card numbers for placeholders before text reaches an LLM, then restores them | Python |
 | [ragmetrics](https://github.com/zips/ragmetrics) | Scores a RAG retriever: recall, precision, MRR and nDCG | Python |
+| [ctxtrim](https://github.com/zips/ctxtrim) | Fits a chat history into a token budget without splitting tool calls from their results | Python |
+| [hiddentext](https://github.com/zips/hiddentext) | Finds and removes invisible characters used to smuggle instructions into prompts | Python |
 | [llmstxt](https://github.com/zips/llmstxt) | Checks an llms.txt file, or drafts one from a sitemap | Go |
 
 **SEO and marketing**
