@@ -1,5 +1,8 @@
 I build tools for AI agents and for the people who run websites. Small, tested, and honest about what they don't do.
 
+<!-- stats:start -->
+<!-- stats:end -->
+
 **Start here**
 
 - [seo-mcp](https://github.com/zips/seo-mcp): gives Claude Code, Cursor and other agents real SEO checks through MCP
