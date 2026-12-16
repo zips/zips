@@ -55,7 +55,7 @@ def gather(fetch=request) -> tuple[list[dict], dict]:
 
 
 def render_releases(releases: list[dict]) -> str:
-    return "\n".join(f"- [{r['repo']} {r['tag'].lstrip('v')}]({r['url']}) - {r['date']}" for r in releases)
+    return "\n".join(f"- [{r['repo']} {r['tag'].lstrip('v')}]({r['url']})" for r in releases)
 
 
 def render_stats(stats: dict) -> str:
