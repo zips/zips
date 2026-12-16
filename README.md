@@ -1,4 +1,16 @@
-[![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
+Small tools. Zero runtime dependencies. Tests or it didn't happen.
+
+**Built with**
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+**Projects**
 
 [![inboxtriage tests](https://img.shields.io/github/actions/workflow/status/zips/inboxtriage/ci.yml?branch=main&label=inboxtriage%20tests)](https://github.com/zips/inboxtriage)
 [![sitecheck tests](https://img.shields.io/github/actions/workflow/status/zips/sitecheck/ci.yml?branch=main&label=sitecheck%20tests)](https://github.com/zips/sitecheck)
@@ -6,5 +18,7 @@
 [![pulsewatch tests](https://img.shields.io/github/actions/workflow/status/zips/pulsewatch/ci.yml?branch=main&label=pulsewatch%20tests)](https://github.com/zips/pulsewatch)
 [![listclean tests](https://img.shields.io/github/actions/workflow/status/zips/listclean/ci.yml?branch=main&label=listclean%20tests)](https://github.com/zips/listclean)
 [![utmkit tests](https://img.shields.io/github/actions/workflow/status/zips/utmkit/ci.yml?branch=main&label=utmkit%20tests)](https://github.com/zips/utmkit)
+[![cronplain tests](https://img.shields.io/github/actions/workflow/status/zips/cronplain/ci.yml?branch=main&label=cronplain%20tests)](https://github.com/zips/cronplain)
+[![redirtrace tests](https://img.shields.io/github/actions/workflow/status/zips/redirtrace/ci.yml?branch=main&label=redirtrace%20tests)](https://github.com/zips/redirtrace)
 
-Small tools. Zero dependencies. Tests or it didn't happen.
+[![profile views](https://komarev.com/ghpvc/?username=zips&label=profile%20views&color=0e75b6&style=flat)](https://github.com/zips)
