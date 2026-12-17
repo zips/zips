@@ -45,14 +45,14 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
+- [gitmsg 0.1.0](https://github.com/zips/gitmsg/releases/tag/v0.1.0)
+- [jsonlkit 0.1.0](https://github.com/zips/jsonlkit/releases/tag/v0.1.0)
 - [llmquota 0.1.0](https://github.com/zips/llmquota/releases/tag/v0.1.0)
 - [promptbook 0.1.0](https://github.com/zips/promptbook/releases/tag/v0.1.0)
 - [promptlint 0.1.0](https://github.com/zips/promptlint/releases/tag/v0.1.0)
 - [customai 0.1.0](https://github.com/zips/customai/releases/tag/v0.1.0)
 - [chatjsonl 0.1.0](https://github.com/zips/chatjsonl/releases/tag/v0.1.0)
 - [hybridsearch 0.1.0](https://github.com/zips/hybridsearch/releases/tag/v0.1.0)
-- [evalmetrics 0.1.0](https://github.com/zips/evalmetrics/releases/tag/v0.1.0)
-- [neardup 0.1.0](https://github.com/zips/neardup/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
