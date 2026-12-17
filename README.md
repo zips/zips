@@ -3,7 +3,7 @@
 I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
-**478 commits** across **40 public projects**, written in Python, TypeScript, Go, Rust, Java, R, Haskell, Shell, Kotlin, Zig, C#, Lua, C++, PHP, Ruby and C.
+**479 commits** across **40 public projects**, written in Python, TypeScript, Go, Rust, Java, R, Haskell, Shell, Kotlin, Zig, C#, Lua, C++, PHP, Ruby and C.
 <!-- stats:end -->
 
 **Start here**
@@ -50,6 +50,7 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
+- [gbnfkit 0.1.0](https://github.com/zips/gbnfkit/releases/tag/v0.1.0)
 - [evalstats 0.1.0](https://github.com/zips/evalstats/releases/tag/v0.1.0)
 - [llmledger 0.1.0](https://github.com/zips/llmledger/releases/tag/v0.1.0)
 - [gitmsg 0.1.0](https://github.com/zips/gitmsg/releases/tag/v0.1.0)
@@ -57,7 +58,6 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 - [llmquota 0.1.0](https://github.com/zips/llmquota/releases/tag/v0.1.0)
 - [promptbook 0.1.0](https://github.com/zips/promptbook/releases/tag/v0.1.0)
 - [promptlint 0.1.0](https://github.com/zips/promptlint/releases/tag/v0.1.0)
-- [customai 0.1.0](https://github.com/zips/customai/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
