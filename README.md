@@ -9,9 +9,11 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Start here**
 
 - [seo-mcp](https://github.com/zips/seo-mcp): gives Claude Code, Cursor and other agents real SEO checks through MCP
+- [customai](https://github.com/zips/customai): your own AI assistant that answers from your documents, on a local or hosted model
 - [mcpcheck](https://github.com/zips/mcpcheck): tests any MCP server from the command line and shows what a model will see
 - [llmjson](https://github.com/zips/llmjson): gets valid JSON out of any LLM reply, including ones cut off mid-answer
 - [promptcheck](https://github.com/zips/promptcheck): regression tests for prompts, for any model or provider
+- [promptlint](https://github.com/zips/promptlint): catches broken tags, leftover placeholders and contradictions in prompts, also as a GitHub Action
 - In your browser, nothing to install: [chat dataset checker](https://zips.github.io/chatjsonl/), [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
 
 **Built with**
@@ -51,6 +53,7 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 
 | Project | What it does | Language |
 | --- | --- | --- |
+| [customai](https://github.com/zips/customai) | Make your own AI assistant from your documents and chat with it in the browser, on Ollama or any OpenAI-compatible API | Python |
 | [seo-mcp](https://github.com/zips/seo-mcp) | MCP server that lets AI agents inspect a page, trace redirects and check robots.txt | TypeScript |
 | [mcpcheck](https://github.com/zips/mcpcheck) | Tests an MCP server from the command line: lists its tools, catches broken definitions and shows their context cost | Go |
 | [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
@@ -60,6 +63,8 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 | [llmcache](https://github.com/zips/llmcache) | Caches LLM calls on disk so the same prompt is never paid for twice | Python |
 | [toolspec](https://github.com/zips/toolspec) | Turns a Python function into a tool definition for OpenAI-style and Anthropic-style APIs, and runs the call | Python |
 | [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
+| [promptlint](https://github.com/zips/promptlint) | Lints prompts and templates: unclosed tags, unfilled variables, hidden characters, leaked keys, conflicting instructions | Ruby |
+| [promptbook](https://github.com/zips/promptbook) | A self-hosted prompt library for a team: fill-in variables, version history with diffs, an API and a CLI | PHP |
 | [chatjsonl](https://github.com/zips/chatjsonl) | Checks chat datasets for fine-tuning in the browser: shows every conversation and every format error | Next.js, React |
 | [inboxtriage](https://github.com/zips/inboxtriage) | Sorts a support inbox with an LLM: category, priority, summary and draft reply, with a fallback when the model fails | Python |
 | [hybridsearch](https://github.com/zips/hybridsearch) | Hybrid search for RAG: BM25 and embeddings merged with reciprocal rank fusion, runs on Android | Kotlin |
