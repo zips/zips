@@ -75,6 +75,7 @@ BADGES = {
     "Zig": ("F7A41D", "zig"),
     "Lua": ("2C2D72", "lua"),
     "Haskell": ("5D4F85", "haskell"),
+    "R": ("276DC3", "r"),
     "Scala": ("DC322F", "scala"),
     "Shell": ("4EAA25", "gnubash"),
     "HTML": ("E34F26", "html5"),
