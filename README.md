@@ -3,7 +3,7 @@
 I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
-**410 commits** across **37 public projects**, written in Python, TypeScript, Go, Rust, Java, Shell, Kotlin, Zig, Lua, C++, PHP, Ruby and C.
+**478 commits** across **40 public projects**, written in Python, TypeScript, Go, Rust, Java, R, Haskell, Shell, Kotlin, Zig, C#, Lua, C++, PHP, Ruby and C.
 <!-- stats:end -->
 
 **Start here**
@@ -27,9 +27,12 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-5D4F85?logo=haskell&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
@@ -47,14 +50,14 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
+- [evalstats 0.1.0](https://github.com/zips/evalstats/releases/tag/v0.1.0)
+- [llmledger 0.1.0](https://github.com/zips/llmledger/releases/tag/v0.1.0)
 - [gitmsg 0.1.0](https://github.com/zips/gitmsg/releases/tag/v0.1.0)
 - [jsonlkit 0.1.0](https://github.com/zips/jsonlkit/releases/tag/v0.1.0)
 - [llmquota 0.1.0](https://github.com/zips/llmquota/releases/tag/v0.1.0)
 - [promptbook 0.1.0](https://github.com/zips/promptbook/releases/tag/v0.1.0)
 - [promptlint 0.1.0](https://github.com/zips/promptlint/releases/tag/v0.1.0)
 - [customai 0.1.0](https://github.com/zips/customai/releases/tag/v0.1.0)
-- [chatjsonl 0.1.0](https://github.com/zips/chatjsonl/releases/tag/v0.1.0)
-- [hybridsearch 0.1.0](https://github.com/zips/hybridsearch/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
