@@ -12,7 +12,7 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 - [mcpcheck](https://github.com/zips/mcpcheck): tests any MCP server from the command line and shows what a model will see
 - [llmjson](https://github.com/zips/llmjson): gets valid JSON out of any LLM reply, including ones cut off mid-answer
 - [promptcheck](https://github.com/zips/promptcheck): regression tests for prompts, for any model or provider
-- In your browser, nothing to install: [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
+- In your browser, nothing to install: [chat dataset checker](https://zips.github.io/chatjsonl/), [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
 
 **Built with**
 
@@ -23,6 +23,8 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 <!-- languages:end -->
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
@@ -55,9 +57,13 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 | [llmcache](https://github.com/zips/llmcache) | Caches LLM calls on disk so the same prompt is never paid for twice | Python |
 | [toolspec](https://github.com/zips/toolspec) | Turns a Python function into a tool definition for OpenAI-style and Anthropic-style APIs, and runs the call | Python |
 | [promptcheck](https://github.com/zips/promptcheck) | Regression tests for prompts: run cases against any command and fail when answers slip | Go |
+| [chatjsonl](https://github.com/zips/chatjsonl) | Checks chat datasets for fine-tuning in the browser: shows every conversation and every format error | Next.js, React |
 | [inboxtriage](https://github.com/zips/inboxtriage) | Sorts a support inbox with an LLM: category, priority, summary and draft reply, with a fallback when the model fails | Python |
+| [hybridsearch](https://github.com/zips/hybridsearch) | Hybrid search for RAG: BM25 and embeddings merged with reciprocal rank fusion, runs on Android | Kotlin |
 | [vecsearch](https://github.com/zips/vecsearch) | Nearest-neighbour search over embeddings in one C header, no vector database needed | C |
+| [neardup](https://github.com/zips/neardup) | Removes near-duplicate documents from training data and RAG corpora with MinHash, checked exactly | C++ |
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
+| [evalmetrics](https://github.com/zips/evalmetrics) | Exact match, F1, ROUGE and BLEU for LLM answers in Java, matching the Python reference packages | Java |
 | [ragmetrics](https://github.com/zips/ragmetrics) | Scores a RAG retriever: recall, precision, MRR and nDCG | Python |
 | [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
 | [ctxtrim](https://github.com/zips/ctxtrim) | Fits a chat history into a token budget without splitting tool calls from their results | Python |
