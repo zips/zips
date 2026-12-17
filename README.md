@@ -3,7 +3,7 @@
 I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
-**314 commits** across **31 public projects**, written in Python, TypeScript, Go, Rust, Java, Kotlin, C++ and C.
+**376 commits** across **34 public projects**, written in Python, TypeScript, Go, Rust, Java, Kotlin, C++, PHP, Ruby and C.
 <!-- stats:end -->
 
 **Start here**
@@ -26,6 +26,8 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 <!-- languages:end -->
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -39,14 +41,14 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
+- [promptbook 0.1.0](https://github.com/zips/promptbook/releases/tag/v0.1.0)
+- [promptlint 0.1.0](https://github.com/zips/promptlint/releases/tag/v0.1.0)
+- [customai 0.1.0](https://github.com/zips/customai/releases/tag/v0.1.0)
 - [chatjsonl 0.1.0](https://github.com/zips/chatjsonl/releases/tag/v0.1.0)
 - [hybridsearch 0.1.0](https://github.com/zips/hybridsearch/releases/tag/v0.1.0)
 - [evalmetrics 0.1.0](https://github.com/zips/evalmetrics/releases/tag/v0.1.0)
 - [neardup 0.1.0](https://github.com/zips/neardup/releases/tag/v0.1.0)
 - [vecsearch 0.1.0](https://github.com/zips/vecsearch/releases/tag/v0.1.0)
-- [mcpcheck 0.1.0](https://github.com/zips/mcpcheck/releases/tag/v0.1.0)
-- [llmstream 0.1.0](https://github.com/zips/llmstream/releases/tag/v0.1.0)
-- [llmcache 0.1.0](https://github.com/zips/llmcache/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
