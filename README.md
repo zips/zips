@@ -3,7 +3,7 @@
 I build tools for AI agents and for the people who run websites. Tested, documented and ready to use.
 
 <!-- stats:start -->
-**269 commits** across **27 public projects**, written in Python, TypeScript, Go, Rust and C.
+**314 commits** across **31 public projects**, written in Python, TypeScript, Go, Rust, Java, Kotlin, C++ and C.
 <!-- stats:end -->
 
 **Start here**
@@ -21,6 +21,9 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 <!-- languages:end -->
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -34,14 +37,14 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 **Latest releases**
 
 <!-- releases:start -->
+- [chatjsonl 0.1.0](https://github.com/zips/chatjsonl/releases/tag/v0.1.0)
+- [hybridsearch 0.1.0](https://github.com/zips/hybridsearch/releases/tag/v0.1.0)
+- [evalmetrics 0.1.0](https://github.com/zips/evalmetrics/releases/tag/v0.1.0)
+- [neardup 0.1.0](https://github.com/zips/neardup/releases/tag/v0.1.0)
 - [vecsearch 0.1.0](https://github.com/zips/vecsearch/releases/tag/v0.1.0)
 - [mcpcheck 0.1.0](https://github.com/zips/mcpcheck/releases/tag/v0.1.0)
 - [llmstream 0.1.0](https://github.com/zips/llmstream/releases/tag/v0.1.0)
 - [llmcache 0.1.0](https://github.com/zips/llmcache/releases/tag/v0.1.0)
-- [llmretry 0.1.0](https://github.com/zips/llmretry/releases/tag/v0.1.0)
-- [toolspec 0.1.0](https://github.com/zips/toolspec/releases/tag/v0.1.0)
-- [hiddentext 0.1.0](https://github.com/zips/hiddentext/releases/tag/v0.1.0)
-- [ctxtrim 0.1.0](https://github.com/zips/ctxtrim/releases/tag/v0.1.0)
 <!-- releases:end -->
 
 **AI and agents**
