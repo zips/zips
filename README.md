@@ -15,6 +15,8 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 - [promptcheck](https://github.com/zips/promptcheck): regression tests for prompts, for any model or provider
 - [promptlint](https://github.com/zips/promptlint): catches broken tags, leftover placeholders and contradictions in prompts, also as a GitHub Action
 - [jsonlkit](https://github.com/zips/jsonlkit): checks, dedupes and splits fine-tuning datasets, one 300 KB binary
+- [llmledger](https://github.com/zips/llmledger): a local proxy that shows what every OpenAI and Anthropic call costs, by model, tag and day
+- [evalstats](https://github.com/zips/evalstats): tells you whether model B really beats model A on your eval, or it is noise
 - In your browser, nothing to install: [chat dataset checker](https://zips.github.io/chatjsonl/), [UTM link builder](https://zips.github.io/utmkit/) and [cron expression explainer](https://zips.github.io/cronplain/)
 
 **Built with**
@@ -64,7 +66,9 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 | [mcpcheck](https://github.com/zips/mcpcheck) | Tests an MCP server from the command line: lists its tools, catches broken definitions and shows their context cost | Go |
 | [memory-mcp](https://github.com/zips/memory-mcp) | MCP server that gives agents a long-term memory in one plain file on your machine | TypeScript |
 | [llmjson](https://github.com/zips/llmjson) | Gets valid JSON out of an LLM reply: strips the chatter, repairs mistakes, closes cut-off output | Python |
+| [gbnfkit](https://github.com/zips/gbnfkit) | Checks, tests and generates llama.cpp grammars: exact errors, runaway-whitespace checks, JSON Schema to GBNF | Haskell |
 | [llmstream](https://github.com/zips/llmstream) | Reads streaming LLM responses without an SDK: events, text and tool calls put back together | Python |
+| [llmledger](https://github.com/zips/llmledger) | Logs the tokens, cost and latency of every LLM call through a local proxy, with daily budgets and reports | C# |
 | [llmquota](https://github.com/zips/llmquota) | Rate limits for LLM apps in Redis or Valkey: requests and tokens per user, shared by every server | Lua |
 | [llmretry](https://github.com/zips/llmretry) | Retries LLM API calls only when it helps: rate limits and server errors, with backoff and Retry-After | Python |
 | [llmcache](https://github.com/zips/llmcache) | Caches LLM calls on disk so the same prompt is never paid for twice | Python |
@@ -80,6 +84,7 @@ I build tools for AI agents and for the people who run websites. Tested, documen
 | [vecsearch](https://github.com/zips/vecsearch) | Nearest-neighbour search over embeddings in one C header, no vector database needed | C |
 | [neardup](https://github.com/zips/neardup) | Removes near-duplicate documents from training data and RAG corpora with MinHash, checked exactly | C++ |
 | [mdchunk](https://github.com/zips/mdchunk) | Splits Markdown into chunks for RAG without cutting code blocks or losing headings | TypeScript |
+| [evalstats](https://github.com/zips/evalstats) | Confidence intervals, paired tests and eval sizing for LLM evals, with a CI gate for regressions | R |
 | [evalmetrics](https://github.com/zips/evalmetrics) | Exact match, F1, ROUGE and BLEU for LLM answers in Java, matching the Python reference packages | Java |
 | [ragmetrics](https://github.com/zips/ragmetrics) | Scores a RAG retriever: recall, precision, MRR and nDCG | Python |
 | [ctxpack](https://github.com/zips/ctxpack) | Packs a folder of code into one prompt-ready file, skipping what .gitignore skips | Rust |
